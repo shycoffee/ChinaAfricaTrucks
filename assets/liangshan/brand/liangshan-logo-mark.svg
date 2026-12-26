@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="China Africa Trucks Liangshan Emblem">
+  <defs>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F6E66"/>
+      <stop offset="55%" stop-color="#0B5A54"/>
+      <stop offset="100%" stop-color="#063532"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0C96B"/>
+      <stop offset="50%" stop-color="#C9972C"/>
+      <stop offset="100%" stop-color="#9A6F18"/>
+    </linearGradient>
+    <linearGradient id="slateGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#223034"/>
+      <stop offset="100%" stop-color="#11191C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Industrial Shield / Octagonal Crest -->
+  <path d="M120 10 L206 42 L222 128 C222 178 178 214 120 230 C62 214 18 178 18 128 L34 42 Z" fill="url(#slateGrad)" stroke="url(#goldGrad)" stroke-width="5"/>
+  <path d="M120 21 L196 49 L210 126 C210 170 171 203 120 218 C69 203 30 170 30 126 L44 49 Z" fill="url(#emeraldGrad)" stroke="#E5BE62" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Subtle Latitude/Longitude Trade Grid -->
+  <ellipse cx="120" cy="112" rx="68" ry="68" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+  <path d="M56 96 Q120 76 184 96" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+  <path d="M120 44 L120 176" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.2"/>
+
+  <!-- Liangshan Origin Star (Top Right) -->
+  <path d="M174 52 L177.5 62.5 L188 66 L177.5 69.5 L174 80 L170.5 69.5 L160 66 L170.5 62.5 Z" fill="url(#goldGrad)"/>
+
+  <!-- Sweeping China-to-Africa Trade Corridor Ribbon -->
+  <path d="M44 156 C64 114 116 84 172 68 C130 92 88 122 66 164 Z" fill="url(#goldGrad)" opacity="0.92"/>
+
+  <!-- Precision Heavy Tractor Head + Liangshan 3-Axle Semi-Trailer Silhouette -->
+  <!-- Semi-Trailer Heavy Deck & Bulkhead -->
+  <path d="M52 118 L136 118 L136 144 L52 144 Z" fill="#F8FAFC"/>
+  <path d="M52 140 L138 140 L138 147 L48 147 Z" fill="url(#goldGrad)"/>
+  <!-- Ribbed Trailer Side Engineering Detail -->
+  <rect x="60" y="123" width="14" height="13" rx="1" fill="#0B5A54" opacity="0.85"/>
+  <rect x="78" y="123" width="14" height="13" rx="1" fill="#0B5A54" opacity="0.85"/>
+  <rect x="96" y="123" width="14" height="13" rx="1" fill="#0B5A54" opacity="0.85"/>
+  <rect x="114" y="123" width="14" height="13" rx="1" fill="#0B5A54" opacity="0.85"/>
+
+  <!-- Heavy Cab-Over-Engine Tractor Head (Right-facing forward momentum) -->
+  <path d="M142 96 L172 96 C179 96 184 100 187 108 L193 125 L193 147 L142 147 Z" fill="#FFFFFF"/>
+  <!-- Aerodynamic Roof Deflector -->
+  <path d="M142 96 L165 87 L173 96 Z" fill="url(#goldGrad)"/>
+  <!-- Windshield & Side Window -->
+  <path d="M162 103 L181 103 L186 118 L162 118 Z" fill="#11191C"/>
+  <rect x="147" y="103" width="11" height="15" rx="1.5" fill="#11191C"/>
+  <!-- Heavy Grille Bars -->
+  <rect x="176" y="125" width="13" height="3" rx="1" fill="#0B5A54"/>
+  <rect x="176" y="131" width="13" height="3" rx="1" fill="#0B5A54"/>
+  <rect x="176" y="137" width="13" height="3" rx="1" fill="url(#goldGrad)"/>
+
+  <!-- Chassis Rail & 3-Axle Liangshan Trailer + Tractor Wheels -->
+  <rect x="52" y="147" width="141" height="5" rx="2" fill="#11191C"/>
+  <!-- 3 Trailer Axles -->
+  <circle cx="64" cy="155" r="8.5" fill="#11191C" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="64" cy="155" r="3.5" fill="url(#goldGrad)"/>
+  <circle cx="84" cy="155" r="8.5" fill="#11191C" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="84" cy="155" r="3.5" fill="url(#goldGrad)"/>
+  <circle cx="104" cy="155" r="8.5" fill="#11191C" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="104" cy="155" r="3.5" fill="url(#goldGrad)"/>
+  <!-- Tractor Drive & Steer Axles -->
+  <circle cx="148" cy="155" r="9" fill="#11191C" stroke="#FFFFFF" stroke-width="2.2"/>
+  <circle cx="148" cy="155" r="3.8" fill="url(#goldGrad)"/>
+  <circle cx="178" cy="155" r="9" fill="#11191C" stroke="#FFFFFF" stroke-width="2.2"/>
+  <circle cx="178" cy="155" r="3.8" fill="url(#goldGrad)"/>
+
+  <!-- Bottom Industrial Monogram Banner -->
+  <path d="M74 180 L166 180 L156 196 L84 196 Z" fill="#11191C" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <text x="120" y="191.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.2" fill="#F0C96B">LIANGSHAN</text>
+</svg>
